@@ -20,8 +20,8 @@ Reference* de Terence Parr.
 
 ## Estructura del Proyecto
 
--   `LabeledExpr.g4` → Gramática ANTLR\
--   `Calc.java` → Programa principal\
+-   `LabeledExpr.g4` → Gramática ANTLR
+-   `Calc.java` → Programa principal
 -   `EvalVisitor.java` → Implementación del Visitor para evaluar expresiones
 -   `Prueba.txt` → Archivo para ejecutar el programa
 
